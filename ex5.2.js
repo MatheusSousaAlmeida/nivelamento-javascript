@@ -14,7 +14,7 @@ switch (diaSemana) {
         console.log("Quinta-feira");
         break;
     case 5:
-        console.log("Sexta-feira")
+        console.log("Sexta-feira");
         break;
     case 6:
         console.log("Sábado");
